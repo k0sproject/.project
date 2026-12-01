@@ -22,3 +22,6 @@ maintainers:
         members:
           - juanluisvaladas
           - soltysh
+      - name: "community-maintainers"
+        members:
+          - bnallapeta
