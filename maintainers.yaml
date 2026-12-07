@@ -23,3 +23,6 @@ maintainers:
           - juanluisvaladas
           - soltysh
           - skikic
+      - name: "community-maintainers"
+        members:
+          - bnallapeta
