@@ -1,23 +1,25 @@
 # .project metadata for k0s
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Set identity_type under legal (has_dco, has_cla)
-
 schema_version: "1.0.0"
 slug: "k0s"
 name: "k0s"
 description: "k0s is a CNCF-certified lightweight, Kubernetes distribution with zero dependencies and zero opinion."
 type: "project"
 project_lead: "bnallapeta"
-slack_channels: # TODO: AUTO-DETECTED — please verify the channel(s) below
-  - name: "#k0s-dev"
+slack_channels:
+  - name: "#k0s-users"
+    workspace: "kubernetes"
+    link: "https://kubernetes.slack.com/archives/C0809EA06QZ"
     primary: true
-# Also detected: "#forest" — please verify the correct channel
+  - name: "#k0s-dev"
+    workspace: "kubernetes"
+    link: "https://kubernetes.slack.com/archives/C07VAPJUECS"
 
 maturity_log:
   - phase: "sandbox"
     date: "2025-01-19T00:00:00Z"
-    issue: "https://github.com/cncf/sandbox/issues/333" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/sandbox/issues/125"
 
 repositories:
   - "https://github.com/k0sproject/k0s"
@@ -30,7 +32,7 @@ adopters:
   path: "https://github.com/k0sproject/k0s/blob/main/ADOPTERS.md"
 
 
-package_managers: # AUTO-DETECTED — please verify
+package_managers:
   go: "github.com/k0sproject/k0s"
 
 social:
@@ -64,6 +66,3 @@ documentation:
 landscape:
   category: "Orchestration & Management"
   subcategory: "Scheduling & Orchestration"
-
-# CLOMonitor Score: 82/100
-# Documentation: 94 | License: 100 | Best Practices: 62 | Security: 68
