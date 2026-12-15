@@ -17,7 +17,8 @@ maintainers:
           - ncopa
           - twz123
       - name: "project-reviewers"
-        members: []
+        members:
+          - seanoseanohay
       - name: "project-contributors"
         members:
           - juanluisvaladas
